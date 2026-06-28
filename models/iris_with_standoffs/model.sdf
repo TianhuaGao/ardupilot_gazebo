@@ -3,6 +3,7 @@
   <model name='iris_with_standoffs'>
     <pose>0 0 0 0 0 0</pose>
     <link name='base_link'>
+      <enable_wind>true</enable_wind>
       <velocity_decay>
         <linear>0.0</linear>
         <angular>0.0</angular>
@@ -257,6 +258,7 @@
 
     </link>
     <link name='imu_link'>
+      <enable_wind>true</enable_wind>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
         <mass>0.15</mass>
@@ -293,6 +295,7 @@
       </axis>
     </joint>
     <link name='rotor_0'>
+      <enable_wind>true</enable_wind>
       <pose>0.13 -0.22 0.023 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
@@ -351,6 +354,7 @@
       </axis>
     </joint>
     <link name='rotor_1'>
+      <enable_wind>true</enable_wind>
       <pose>-0.13 0.2 0.023 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
@@ -409,6 +413,7 @@
       </axis>
     </joint>
     <link name='rotor_2'>
+      <enable_wind>true</enable_wind>
       <pose>0.13 0.22 0.023 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
@@ -467,6 +472,7 @@
       </axis>
     </joint>
     <link name='rotor_3'>
+      <enable_wind>true</enable_wind>
       <pose>-0.13 -0.2 0.023 0 0 0</pose>
       <inertial>
         <pose>0 0 0 0 0 0</pose>
